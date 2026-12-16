@@ -1,0 +1,8 @@
+Outaged Line,Maximum Voltage (pu),Maximum Voltage Bus,Minimum Voltage (pu),Minimum Voltage Bus,Maximum Loading (%),Overloaded Line,Status
+North-South,1.06,North,0.9650443465267133,Elm,239.0993163227157,Lake-Main,Converged
+North-Lake,1.06,North,0.9555434039680057,Lake,112.8893276092559,South-Lake,Converged
+South-Lake,1.06,North,0.965745559580813,Elm,97.4241313486389,South-Main,Converged
+South-Main,1.06,North,0.9641160959925381,Elm,135.18710822355555,Lake-Main,Converged
+South-Elm,1.06,North,0.8494271918491847,Elm,716.1016963596809,Main-Elm,Converged
+Lake-Main,1.06,North,0.9634279821581966,Elm,104.35166134978051,South-Main,Converged
+Main-Elm,1.06,North,0.9608710058674719,Elm,87.15230130320025,North-South,Converged
